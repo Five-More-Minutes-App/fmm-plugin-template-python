@@ -3,7 +3,7 @@
   "id": "my-plugin",
   "name": "My Plugin",
   "description": "Replace this with what your plugin does, in a sentence or two that a parent can read and understand.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "author": {
     "name": "Your Name",
     "url": "https://example.com"
