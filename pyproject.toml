@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fmm-plugin-template-python"
-version = "0.1.0"
+version = "1.0.0"
 description = "A starting point for a Five More Minutes plugin in Python: a small aiohttp client, an event helper, and a working example."
 readme = "README.md"
 requires-python = ">=3.11"
